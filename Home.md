@@ -12,3 +12,6 @@ Here you’ll find:
 - Advanced notes for deeper technical understanding
 
 Use the sidebar to explore each topic.
+
+TL;DR:
+This project gives you a clean, safe, minimal unattend.xml that automates Windows setup without hacks, tweaks, or risky behavior. It skips OOBE, creates a local admin account, and gets you to the desktop faster. Everything is transparent and editable.
