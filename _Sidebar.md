@@ -29,3 +29,6 @@ The template is safe to use while connected to the internet because:
 ### 4. Compliance
 This method uses only documented Windows Setup features.  
 It does not modify Windows, bypass protections, or exploit vulnerabilities.
+
+TL;DR:
+The file uses only official Windows Setup components. It automates OOBE, applies basic defaults, and creates a local account. No scripts, no system changes, no hidden behavior — just documented Microsoft features doing exactly what they’re supposed to.
