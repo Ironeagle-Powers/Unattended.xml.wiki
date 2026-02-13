@@ -108,3 +108,7 @@ Nothing is hacked.
 Nothing is modified.  
 
 Windows simply follows its own documented logic.
+
+TL;DR:
+
+The unattended file works with or without internet because it doesn’t rely on unsupported tricks. It doesn’t bypass Microsoft account requirements — it simply uses valid, documented methods that Windows already supports.
