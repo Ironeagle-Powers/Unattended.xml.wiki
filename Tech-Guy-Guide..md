@@ -1,86 +1,75 @@
-This project gives you a clean, safe, predictable  you can use anywhere without worrying about hidden tweaks or questionable behavior.
+Unattended.xml — Minimal Windows 11 Automated Deployment
 
-What This File Actually Does
-This unattended file automates the boring parts of Windows Setup:
-• 	Skips the OOBE screens
-• 	Creates a simple local administrator account
-• 	Applies region, language, and time zone
-• 	Gets you to the desktop faster
-• 	Works offline or online
-• 	Uses only documented Windows components
-There’s no magic here — just clean automation.
+A minimal, deterministic unattended configuration for Windows 11.
 
-What This File Does Not Do
-This is where most tech people breathe a sigh of relief:
-• 	No activation bypasses
-• 	No Microsoft account hacks
-• 	No registry tweaks
-• 	No debloating
-• 	No service changes
-• 	No scripts or executables
-• 	No security modifications
-It’s intentionally minimal so you can trust it on any machine.
+This answer file automates only the essential setup phases required for a clean, reproducible installation. It avoids registry hacks, activation bypasses, hardware requirement modifications, or undocumented behavior.
 
-Why This Exists
-If you’ve ever searched for unattended files online, you already know the problem:
-• 	They’re bloated
-• 	They’re outdated
-• 	They’re full of “tweaks” nobody asked for
-• 	They break on new Windows builds
-• 	They’re written for enterprise imaging, not normal installs
-• 	They’re often unsafe or opaque
-This project fixes that by giving you a clean baseline you can use personally or professionally.
+Designed for deployment engineers, IT technicians, and power users who want a predictable baseline installation without altering Windows’ default compliance model.
 
-How to Use It (Tech‑Guy Version)
-You already know this workflow, but here’s the quick refresher:
-1. 	Download 
-2. 	Place it in:
+Features
 
-3. 	Boot from the USB
-4. 	Install Windows normally
-5. 	OOBE disappears
-6. 	You land on the desktop with a local admin account
-That’s the whole point — less babysitting, more doing.
+Creates the first persistent local Administrator account (RID 1000)
 
-Common Tech‑Guy Questions
-Does this break anything?
-No. It sticks to Microsoft‑supported components only.
-Can I customize it?
-Absolutely. It’s designed to be a clean foundation.
-Can I use this for clients?
-Yes — it’s safe, transparent, and easy to explain.
-Does it work offline?
-Yes. That’s one of its biggest strengths.
-Does it work on the latest Windows builds?
-Yes — because it avoids unsupported tricks.
+Sets system locale, input method, and UI language (en-US)
 
-Safe Things You Can Edit
-You can modify these without risk:
-• 	Username
-• 	Password
-• 	Computer name
-• 	Region/language
-• 	Time zone
-You can also add optional components like:
-• 	Auto‑logon
-• 	OEM info
-• 	First‑logon commands
-Just keep it clean and test your changes.
+Skips non-essential OOBE screens (EULA, OEM registration, online account prompts)
 
-Philosophy for Tech People
-1. Minimalism = Stability
-The fewer assumptions you make, the fewer things break.
-2. Transparency = Trust
-Everything is visible in the XML.
-No scripts. No binaries. No surprises.
-3. Defaults = Compatibility
-Sticking to Microsoft defaults ensures this file works everywhere.
+Assigns a unique machine identity during deployment
 
-When You’re Helping Someone Else
-This file is perfect for:
-• 	Family installs
-• 	Reinstalling Windows for a friend
-• 	Helping someone with slow or no internet
-• 	Setting up a clean machine for a client
-• 	Anyone who hates OOBE
-It gets them to a usable desktop without you hovering over the keyboard.
+Compatible with WinPE, VHD/VHDX boot, and bare-metal installation
+
+Preserves activation, licensing, servicing stack integrity, and system binaries
+
+Why RID 1000
+
+Ensures the first real local account receives RID 1000, preventing SID shifts caused by temporary setup or provisioning accounts.
+
+This maintains predictable user namespace alignment across deployments.
+
+Scope & Limitations
+
+This configuration:
+
+Does not bypass TPM, Secure Boot, or CPU requirement checks
+
+Does not alter activation, licensing, or product keys
+
+Does not execute scripts or modify the registry outside documented unattended schema
+
+Stores no passwords, keys, or sensitive data
+
+It strictly follows Microsoft’s documented unattended deployment structure.
+
+Deployment
+
+Save the file as Autounattend.xml
+
+Place it in the root of a Windows 11 installation USB
+
+Boot the target machine from the USB
+
+Windows Setup processes the file during:
+
+specialize — system identity initialization and hardware preparation
+
+oobeSystem — user creation and final provisioning
+
+No additional tooling is required.
+
+Optional: Compatible with VHD/VHDX-based deployment and recovery workflows.
+
+Compatibility
+
+Windows 11 installation media (21H2 or newer)
+
+WinPE environments
+
+Bare-metal or virtualized deployments
+
+Offline or fully online installation workflows
+
+Online Installation Behavior
+
+This configuration is safe to use while connected to the internet.
+
+Because it does not provision Microsoft accounts or alter identity workflows, Windows remains in a standard retail configuration. Windows Update and activation operate normally.
