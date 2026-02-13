@@ -80,3 +80,5 @@ If you want, I can now:
 • 	build the Troubleshooting page
 • 	or help you restructure the sidebar
 Just tell me which page you want next.
+
+⚠️ Important: The unattend.xml must specify a valid username for the local administrator account. If you copy this template and leave the username blank or set to Null, Windows will either fail setup or prompt for manual input, breaking unattended installation. Double-check username values before use!
