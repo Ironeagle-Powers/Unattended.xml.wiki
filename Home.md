@@ -1,4 +1,4 @@
-🏠 Home (Polished Version — Ready to Paste Into Your Wiki)
+🏠 Home (Final Clean Version)
 Welcome to the Unattended.xml Wiki
 This wiki documents the design, behavior, and purpose of a minimal, identity‑neutral Unattended.xml template.
 Its goal is simple: provide a clean, compliant, retail‑aligned Windows installation that avoids identity contamination — without scripts, hacks, or bypasses.
@@ -62,3 +62,21 @@ The template is safe to use online because:
 4. Compliance
 This method uses only documented Windows Setup features.
 It does not modify Windows, bypass protections, or exploit vulnerabilities.
+
+Where to Go Next
+• 	How It Works — Architectural overview
+• 	Why It Works Online — Identity‑safe behavior explained
+• 	A Different Approach — Philosophy and comparison
+• 	FAQ — Common questions
+• 	Troubleshooting — Fixes for unexpected behavior
+• 	Advanced Notes — Deeper technical understanding
+
+✔️ This is the version you should paste into your Wiki.
+If you want, I can now:
+• 	build the A Different Approach page
+• 	build the How It Works page
+• 	build the Works Online page
+• 	build the FAQ
+• 	build the Troubleshooting page
+• 	or help you restructure the sidebar
+Just tell me which page you want next.
