@@ -8,7 +8,7 @@ This page answers the most common questions about the minimal Unattended.xml tem
 
 ### Does this file create any accounts?
 No. The XML does not create users.  
-Windows creates the first local administrator naturally during setup, which results in a clean SID ending in **1000**.
+Windows creates the first local administrator naturally during setup, resulting in a clean SID ending in **1000**.
 
 ### Does this bypass Microsoft Account requirements?
 No. Nothing is bypassed.  
