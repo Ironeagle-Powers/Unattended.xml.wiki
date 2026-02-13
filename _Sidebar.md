@@ -1,3 +1,6 @@
+TL;DR:
+The unattended file works with or without internet because it doesn’t rely on unsupported tricks. It doesn’t bypass Microsoft account requirements — it simply uses valid, documented methods that Windows already supports.
+
 # How It Works
 
 This project uses a minimal Unattended.xml file that instructs Windows Setup to skip OOBE (Out‑of‑Box Experience) without creating accounts, modifying identity, or altering system behavior.
