@@ -62,4 +62,4 @@ This guide provides a minimal, compliant, identity‑neutral deployment method t
 • 	Preserves RID 1000
 • 	Avoids all hacks and bypasses
 • 	Works online or offline
-• 	Produces a predictable, retail‑aligned installatio
+• 	Produces a predictable, retail‑aligned installation
